@@ -34,6 +34,7 @@
  Change these options in CMake:
  * CMAKE_BUILD_TYPE = MinSizeRel
  * CMAKE_CXX_FLAGS (Advanced option, needed on Unix) = -fPIC
+ * To force Bullet3 library path on linux, you may add to CMAKE_CXX_FLAGS: -Wl,-rpath=pathToBullet3Libs
 
 5. Build the libbulletc solution on Windows or run "make" on Unix.
 

@@ -15,7 +15,7 @@
  You can change these options:
  * **BULLET_INCLUDE_DIR** - the location of bullet3/src (autodetected)
  * **CMAKE_BUILD_TYPE** - Release, Debug, MinSizeRel or RelWithDebInfo
- * CMAKE_CXX_FLAGS - To force Bullet3 library path on Linux, you may add -Wl,-rpath=pathToBullet3Libs
+ * **CMAKE_CXX_FLAGS** - To force Bullet3 library path on Linux, you may add -Wl,-rpath=pathToBullet3Libs
  * **USE_DOUBLE_PRECISION** - double precision is currently not available for P/Invoke, but can be set for libbulletc alone
 
 3. Build libbulletc

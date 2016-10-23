@@ -1,6 +1,7 @@
 # Prerequisites
  * CMake
- * CMake-compatible C++ compiler (Visual Studio 2015, GCC, etc.)
+ * CMake-compatible C++ compiler (Visual Studio, GCC, etc.)
+ * C# compiler (Visual Studio or Mono C# Compiler)
 
 # Instructions
 

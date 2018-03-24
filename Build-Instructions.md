@@ -18,6 +18,7 @@
      * BulletSharp
      * libbulletc
        * CMakeLists.txt
+       * ...
 
 ### 2. Generate libbulletc solution files with CMake
  * Set the **source code** directory to BulletSharpPInvoke/libbulletc

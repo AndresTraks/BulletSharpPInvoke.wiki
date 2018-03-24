@@ -5,11 +5,21 @@
 
 # Instructions
 
-1. Fetch Bullet and BulletSharp
+### 1. Fetch Bullet and BulletSharp
  * git clone **https://github.com/bulletphysics/bullet3**
  * git clone **https://github.com/AndresTraks/BulletSharpPInvoke**
 
-2. Generate libbulletc solution files with CMake
+  You should have this folder structure:
+ * <root_folder>
+   * bullet3
+     * CMakeLists.txt
+     * ...
+   * BulletSharpPInvoke
+     * BulletSharp
+     * libbulletc
+       * CMakeLists.txt
+
+### 2. Generate libbulletc solution files with CMake
  * Set the **source code** directory to BulletSharpPInvoke/libbulletc
  * Set the **build** directory to e.g. BulletSharpPInvoke/libbulletc/build
 
@@ -20,10 +30,9 @@
  * **USE_DOUBLE_PRECISION** - double precision is currently not available for P/Invoke, but can be set for libbulletc alone
  * **BULLET2_USE_THREAD_LOCKS** - to enable multithreading, select BULLET2_USE_THREAD_LOCKS, press Configure and then select available libraries: **BULLET2_USE_PPL_MULTITHREADING**, **BULLET2_USE_OPEN_MP_MULTITHREADING**, **BULLET2_USE_TBB_MULTITHREADING**
 
-3. Build libbulletc
+### 3. Build libbulletc
 
- a. On Windows, open **BulletSharpPInvoke/libbulletc/build/libbulletc.sln** and build the solution.
+ * On Windows, open **BulletSharpPInvoke/libbulletc/build/libbulletc.sln** and build the solution.
+ * On Unix, open a terminal at **BulletSharpPInvoke/libbulletc/build** and run "**make**".
 
- b. On Unix, open a terminal at **BulletSharpPInvoke/libbulletc/build** and run "**make**".
-
-4. Open **BulletSharpPInvoke/BulletSharpPInvoke/BulletSharpPInvoke.sln** and build the solution.
+### 4. Open **BulletSharpPInvoke/BulletSharpPInvoke/BulletSharpPInvoke.sln** and build the solution.

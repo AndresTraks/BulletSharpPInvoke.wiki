@@ -35,4 +35,4 @@
  * On Windows, open **BulletSharpPInvoke/libbulletc/build/libbulletc.sln** and build the solution.
  * On Unix, open a terminal at **BulletSharpPInvoke/libbulletc/build** and run "**make**".
 
-### 4. Open **BulletSharpPInvoke/BulletSharpPInvoke/BulletSharpPInvoke.sln** and build the solution.
+### 4. Open **BulletSharpPInvoke/BulletSharp/BulletSharpPInvoke.sln** and build the solution.

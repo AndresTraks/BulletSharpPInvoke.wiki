@@ -9,17 +9,6 @@
  * git clone **https://github.com/bulletphysics/bullet3**
  * git clone **https://github.com/AndresTraks/BulletSharpPInvoke**
 
-  You should have this folder structure:
- * <root_folder>
-   * bullet3
-     * CMakeLists.txt
-     * ...
-   * BulletSharpPInvoke
-     * BulletSharp
-     * libbulletc
-       * CMakeLists.txt
-       * ...
-
 ### 2. Generate libbulletc solution files with CMake
  * Set the **source code** directory to BulletSharpPInvoke/libbulletc
  * Set the **build** directory to e.g. BulletSharpPInvoke/libbulletc/build

@@ -14,14 +14,15 @@
  * Set the **build** directory to e.g. BulletSharpPInvoke/libbulletc/build
 
  You can change these options:
+ * **Optional platform for generator** - x64, Win32
  * **BULLET_INCLUDE_DIR** - the location of bullet3/src (autodetected)
  * **CMAKE_BUILD_TYPE** - Release, Debug, MinSizeRel or RelWithDebInfo
  * **USE_DOUBLE_PRECISION** - double precision is currently not available for P/Invoke, but can be set for libbulletc alone
  * **BULLET2_MULTITHREADING** - to enable multithreading, select BULLET2_MULTITHREADING, press Configure and then select available libraries: **BULLET2_USE_PPL_MULTITHREADING**, **BULLET2_USE_OPEN_MP_MULTITHREADING**, **BULLET2_USE_TBB_MULTITHREADING**
 
 ### 3. Build libbulletc
+ * On Windows, open **BulletSharpPInvoke/libbulletc/build/libbulletc.sln** and build the solution
+ * On Unix, open a terminal at **BulletSharpPInvoke/libbulletc/build** and run "**make**"
 
- * On Windows, open **BulletSharpPInvoke/libbulletc/build/libbulletc.sln** and build the solution.
- * On Unix, open a terminal at **BulletSharpPInvoke/libbulletc/build** and run "**make**".
-
-### 4. Open **BulletSharpPInvoke/BulletSharp/BulletSharpPInvoke.sln** and build the solution.
+### 4. Build BulletSharp
+ * Open **BulletSharpPInvoke/BulletSharp/BulletSharpPInvoke.sln** and build the solution

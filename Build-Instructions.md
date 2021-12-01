@@ -16,7 +16,6 @@
  You can change these options:
  * **Optional platform for generator** - x64, Win32
  * **BULLET_INCLUDE_DIR** - the location of bullet3/src (autodetected)
- * **CMAKE_BUILD_TYPE** - Release, Debug, MinSizeRel or RelWithDebInfo
  * **USE_DOUBLE_PRECISION** - use with the [double precision branch](https://github.com/AndresTraks/BulletSharpPInvoke/tree/double-precision)
  * **BULLET2_MULTITHREADING** - to enable multithreading, select BULLET2_MULTITHREADING, press Configure and then select available libraries: **BULLET2_USE_PPL_MULTITHREADING**, **BULLET2_USE_OPEN_MP_MULTITHREADING**, **BULLET2_USE_TBB_MULTITHREADING**
 
